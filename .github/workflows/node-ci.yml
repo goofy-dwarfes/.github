@@ -1,0 +1,38 @@
+# Reusable CI for pnpm + TypeScript repos in the org.
+# Use it from a repo like this:
+#   jobs:
+#     ci:
+#       uses: goofy-dwarfes/.github/.github/workflows/node-ci.yml@main
+name: node-ci
+
+on:
+  workflow_call:
+    inputs:
+      node-version:
+        description: Node.js version
+        type: string
+        default: "24"
+      lint:
+        description: Run `pnpm lint`
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+jobs:
+  ci:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ inputs.node-version }}
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - if: ${{ inputs.lint }}
+        run: pnpm lint
+      - run: pnpm typecheck
+      - run: pnpm test

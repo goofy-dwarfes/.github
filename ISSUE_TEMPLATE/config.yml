@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security problem
+    url: https://github.com/goofy-dwarfes/.github/blob/main/SECURITY.md
+    about: Do not open a public issue. Read our security policy.
+  - name: Say hello
+    url: https://goofy-dwarfes.github.io
+    about: Everything else.
