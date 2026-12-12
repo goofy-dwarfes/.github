@@ -29,7 +29,7 @@ Our first games are on the anvil. Star or watch this org to see them when they c
 
 ### 🍺 Say hi
 
-Open an issue on any repo, or find us in the mines.
+Visit [goofy-dwarfes.github.io](https://goofy-dwarfes.github.io), write to [hello@forge.salmen.dev](mailto:hello@forge.salmen.dev), or open an issue on any repo.
 
 <br>
 
