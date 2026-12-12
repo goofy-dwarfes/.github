@@ -1,0 +1,23 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .:
+    dependencies:
+      opentype.js:
+        specifier: ^2.0.1
+        version: 2.0.1
+
+packages:
+
+  opentype.js@2.0.1:
+    resolution: {integrity: sha512-P4rQdJ4EY09DSqRk41cFK6Qo25bPVIZXOi23g4E9iJCTFXMsalX+QQfsaSepDAdGDmbO3LzYyF/ksiFDB9E+5Q==}
+    hasBin: true
+
+snapshots:
+
+  opentype.js@2.0.1: {}

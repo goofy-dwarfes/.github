@@ -1,0 +1,11 @@
+{
+  "name": "goofy-dwarfes-brand",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs && ./render.sh"
+  },
+  "dependencies": {
+    "opentype.js": "^2.0.1"
+  }
+}
