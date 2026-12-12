@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<title>Dented iron helmet with a patched horn</title>
+<g stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(-57 77) scale(1.2)">
+<path d="M150 178 C100 170 72 124 76 58 C98 100 132 124 176 132Z" fill="#FFF4E0" stroke="#1A1426" stroke-width="9"/>
+<path d="M82 103 Q104 149 161 151L150 174Q100 163 82 103" fill="#FFC9A3" opacity="0.65"/>
+<path d="M96 104Q106 122 130 134" fill="none" stroke="#1A1426" stroke-width="5" opacity="0.35"/>
+<path d="M336 132 C392 116 440 152 446 236 C424 204 396 186 360 182Z" fill="#FFF4E0" stroke="#1A1426" stroke-width="9"/>
+<path d="M355 155Q419 161 439 220 Q406 181 358 177Z" fill="#FFC9A3" opacity="0.7"/>
+<g transform="rotate(38 402 168)">
+<path d="M386 156h34q8 0 8 8v8q0 8 -8 8h-34q-8 0 -8 -8v-8q0 -8 8 -8Z" fill="#FFC9A3" stroke="#1A1426" stroke-width="6"/>
+<circle cx="396" cy="168" r="2.6" fill="#1A1426"/>
+<circle cx="410" cy="168" r="2.6" fill="#1A1426"/>
+</g>
+<path d="M132 192C130 102 256 79 324 117 Q321 139 349 134 Q381 155 380 192Z" fill="#9AA8BC" stroke="#1A1426" stroke-width="9"/>
+<path d="M300 112Q344 151 309 182H375Q371 155 348 139Q318 144 319 120Z" fill="#6C7A91"/>
+<path d="M320 129l-11 13 8 3 -7 12" fill="none" stroke="#6C7A91" stroke-width="5"/>
+<path d="M165 157Q176 131 212 120" fill="none" stroke="#fff" stroke-width="8" opacity="0.62"/>
+<path d="M238 96L256 58L274 96Z" fill="#FFC83D" stroke="#1A1426" stroke-width="9"/>
+<path d="M137 176h238q19 0 19 19v0q0 19 -19 19h-238q-19 0 -19 -19v0q0 -19 19 -19Z" fill="#FFC83D" stroke="#1A1426" stroke-width="9"/>
+<path d="M124 197Q131 202 142 202H361Q382 202 389 190Q391 210 373 210H137Q127 210 124 197Z" fill="#E89B12"/>
+<path d="M139 185H224" fill="none" stroke="#fff" stroke-width="4" opacity="0.62"/>
+<circle cx="160" cy="195" r="5" fill="#E89B12"/>
+<circle cx="208" cy="195" r="5" fill="#E89B12"/>
+<circle cx="256" cy="195" r="5" fill="#E89B12"/>
+<circle cx="304" cy="195" r="5" fill="#E89B12"/>
+<circle cx="352" cy="195" r="5" fill="#E89B12"/>
+</g>
+<g transform="translate(122 176) scale(0.85)">
+<path d="M0 -28 Q3 -4 22 0 Q3 3 0 28 Q-3 3 -22 0 Q-3 -4 0 -28Z" fill="#FFE7A0" stroke="#FFE7A0" stroke-width="3"/>
+</g>
+<g transform="translate(385 163) scale(0.45)">
+<path d="M0 -28 Q3 -4 22 0 Q3 3 0 28 Q-3 3 -22 0 Q-3 -4 0 -28Z" fill="#FFE7A0" stroke="#FFE7A0" stroke-width="3"/>
+</g>
+<g transform="translate(97 335) scale(0.38)">
+<path d="M0 -28 Q3 -4 22 0 Q3 3 0 28 Q-3 3 -22 0 Q-3 -4 0 -28Z" fill="#FFE7A0" stroke="#FFE7A0" stroke-width="3"/>
+</g>
+</g>
+</svg>

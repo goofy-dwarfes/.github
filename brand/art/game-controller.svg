@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<title>Horned iron gamepad with a braided beard tassel</title>
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M206 261Q197 321 232 353Q219 385 244 403Q220 437 241 472Q285 465 291 434Q296 417 271 401Q302 385 279 349Q313 306 305 261Z" fill="#F2802E" stroke="#1A1426" stroke-width="9"/>
+<path d="M257 316L285 299L279 336L254 360L275 379L263 399L253 399L231 374L238 351L223 324Z" fill="#C9581A"/>
+<path d="M213 312Q274 324 283 367M291 317L255 340M228 360L264 391M260 418L252 448" fill="none" stroke="#1A1426" stroke-width="6"/>
+<path d="M232 383h48q10 0 10 10v11q0 10 -10 10h-48q-10 0 -10 -10v-11q0 -10 10 -10Z" fill="#FFC83D" stroke="#1A1426" stroke-width="9"/>
+<path d="M238 393h25.84" fill="none" stroke="#FFE7A0" stroke-width="6"/>
+<path d="M235 405h42" fill="none" stroke="#E89B12" stroke-width="6"/>
+<g transform="translate(-4 -17)">
+<path d="M151 176Q65 167 57 56Q101 114 172 114Z" fill="#FFF4E0" stroke="#1A1426" stroke-width="10"/>
+<path d="M359 176Q449 167 463 56Q419 114 344 114Z" fill="#FFF4E0" stroke="#1A1426" stroke-width="10"/>
+<path d="M88 115L108 131M428 115L408 131" fill="none" stroke="#FFC9A3" stroke-width="8"/>
+</g>
+<path d="M144 99Q81 106 64 188L31 347C15 438 96 451 137 397L204 311H308L375 397C416 451 497 438 481 347L448 188Q431 106 368 99Z" fill="#6C7A91" stroke="#1A1426" stroke-width="10"/>
+<path d="M126 120H386Q429 132 441 194L475 349Q467 401 424 392Q405 388 366 332L322 282H190L126 357Q64 430 37 349L71 189Q80 136 126 120Z" fill="#9AA8BC"/>
+<path d="M51 324L70 246M462 324L442 246" fill="none" stroke="#6C7A91" stroke-width="11"/>
+<path d="M78 187Q86 150 112 139" fill="none" stroke="#fff" stroke-width="8" opacity="0.62"/>
+<path d="M134 96h244q15 0 15 15v10q0 15 -15 15h-244q-15 0 -15 -15v-10q0 -15 15 -15Z" fill="#FFC83D" stroke="#1A1426" stroke-width="9"/>
+<path d="M135 106h104.12" fill="none" stroke="#FFE7A0" stroke-width="6"/>
+<path d="M132 127h248" fill="none" stroke="#E89B12" stroke-width="6"/>
+<circle cx="142" cy="213" r="67" fill="#6C7A91" stroke="#1A1426" stroke-width="7"/>
+<path d="M122 163H162V193H192V233H162V263H122V233H92V193H122Z" fill="#2B1E4F" stroke="#1A1426" stroke-width="8"/>
+<path d="M133 184V175H150M103 207H124" fill="none" stroke="#3A2A66" stroke-width="6"/>
+<circle cx="371" cy="213" r="68" fill="#6C7A91" stroke="#1A1426" stroke-width="7"/>
+<circle cx="371" cy="172" r="19" fill="#FFC83D" stroke="#1A1426" stroke-width="7"/>
+<circle cx="366" cy="166" r="5" fill="#FFF4E0"/>
+<circle cx="412" cy="213" r="19" fill="#F2802E" stroke="#1A1426" stroke-width="7"/>
+<circle cx="407" cy="207" r="5" fill="#FFF4E0"/>
+<circle cx="371" cy="254" r="19" fill="#3DD6A3" stroke="#1A1426" stroke-width="7"/>
+<circle cx="366" cy="248" r="5" fill="#FFF4E0"/>
+<circle cx="330" cy="213" r="19" fill="#7B5CFF" stroke="#1A1426" stroke-width="7"/>
+<circle cx="325" cy="207" r="5" fill="#FFF4E0"/>
+<path d="M256 78L292 116L256 156L220 116Z" fill="#FFC83D" stroke="#1A1426" stroke-width="8"/>
+<path d="M256 95L275 116L256 137L237 116Z" fill="#7B5CFF" stroke="#1A1426" stroke-width="6"/>
+<path d="M238 195h36q14 0 14 14v0q0 14 -14 14h-36q-14 0 -14 -14v0q0 -14 14 -14Z" fill="#1A1426"/>
+<path d="M238 208H251" fill="none" stroke="#3DD6A3" stroke-width="8"/>
+<circle cx="271" cy="208" r="4" fill="#FFC83D"/>
+<path d="M236 252H244M268 252H276" fill="none" stroke="#1A1426" stroke-width="10"/>
+<circle cx="149" cy="116" r="9" fill="#E89B12" stroke="#1A1426" stroke-width="4"/>
+<circle cx="148" cy="114" r="6.84" fill="#FFC83D"/>
+<circle cx="147" cy="113" r="2.6999999999999997" fill="#FFF4E0"/>
+<circle cx="361" cy="116" r="9" fill="#E89B12" stroke="#1A1426" stroke-width="4"/>
+<circle cx="360" cy="114" r="6.84" fill="#FFC83D"/>
+<circle cx="359" cy="113" r="2.6999999999999997" fill="#FFF4E0"/>
+<circle cx="86" cy="334" r="9" fill="#E89B12" stroke="#1A1426" stroke-width="4"/>
+<circle cx="85" cy="332" r="6.84" fill="#FFC83D"/>
+<circle cx="84" cy="331" r="2.6999999999999997" fill="#FFF4E0"/>
+<circle cx="426" cy="334" r="9" fill="#E89B12" stroke="#1A1426" stroke-width="4"/>
+<circle cx="425" cy="332" r="6.84" fill="#FFC83D"/>
+<circle cx="424" cy="331" r="2.6999999999999997" fill="#FFF4E0"/>
+<circle cx="183" cy="282" r="9" fill="#E89B12" stroke="#1A1426" stroke-width="4"/>
+<circle cx="182" cy="280" r="6.84" fill="#FFC83D"/>
+<circle cx="181" cy="279" r="2.6999999999999997" fill="#FFF4E0"/>
+<circle cx="329" cy="282" r="9" fill="#E89B12" stroke="#1A1426" stroke-width="4"/>
+<circle cx="328" cy="280" r="6.84" fill="#FFC83D"/>
+<circle cx="327" cy="279" r="2.6999999999999997" fill="#FFF4E0"/>
+<g transform="translate(197 64) scale(0.55)">
+<path d="M0 -28 Q3 -4 22 0 Q3 3 0 28 Q-3 3 -22 0 Q-3 -4 0 -28Z" fill="#FFE7A0" stroke="#FFE7A0" stroke-width="3"/>
+</g>
+<g transform="translate(334 51) scale(0.74)">
+<path d="M0 -28 Q3 -4 22 0 Q3 3 0 28 Q-3 3 -22 0 Q-3 -4 0 -28Z" fill="#FFE7A0" stroke="#FFE7A0" stroke-width="3"/>
+</g>
+</g>
+</svg>

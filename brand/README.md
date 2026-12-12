@@ -26,6 +26,7 @@ Our mascot is a dwarf with a dented helmet, one floppy horn with a bandage, a bi
 | [`banner/`](banner/) | README and page headers, light and dark. |
 | [`social/social-preview.svg`](social/social-preview.svg) | 1280×640 link preview card. |
 | [`png/`](png/) | PNG exports of all of the above, plus `favicon.ico`. |
+| [`art/`](art/) | Illustrations: hero cave layers, forge backdrop, clipart (minecart, pickaxe, torch, gems, chest, ale mug and more). See [`art/_sheet.png`](art/_sheet.png). |
 
 All text in the SVGs is outlined, so they look the same everywhere with no font installed.
 

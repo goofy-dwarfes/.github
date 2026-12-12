@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<title>Iron pick with a wrapped grip and amethyst socket</title>
+<g stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(5 0)">
+<g transform="translate(315 160) rotate(43)">
+<path d="M-21 -48H21L25 376H-25Z" fill="#F2802E" stroke="#1A1426" stroke-width="10"/>
+<path d="M5 -42H16L20 372H-8Q10 190 5 -42" fill="#C9581A"/>
+<path d="M-10 73L-11 149" fill="none" stroke="#fff" stroke-width="6" opacity="0.62"/>
+<path d="M-3 167Q3 183 -5 212" fill="none" stroke="#C9581A" stroke-width="5"/>
+<path d="M-18 224h36q10 0 10 10v131q0 10 -10 10h-36q-10 0 -10 -10v-131q0 -10 10 -10Z" fill="#2B1E4F" stroke="#1A1426" stroke-width="9"/>
+<g transform="translate(0 231)">
+<path d="M-26 16L26 -4V25L-26 45Z" fill="#3A2A66" stroke="#1A1426" stroke-width="6"/>
+<path d="M-16 21L11 11" fill="none" stroke="#7B5CFF" stroke-width="4" opacity="0.65"/>
+</g>
+<g transform="translate(0 263)">
+<path d="M-26 16L26 -4V25L-26 45Z" fill="#3A2A66" stroke="#1A1426" stroke-width="6"/>
+<path d="M-16 21L11 11" fill="none" stroke="#7B5CFF" stroke-width="4" opacity="0.65"/>
+</g>
+<g transform="translate(0 295)">
+<path d="M-26 16L26 -4V25L-26 45Z" fill="#3A2A66" stroke="#1A1426" stroke-width="6"/>
+<path d="M-16 21L11 11" fill="none" stroke="#7B5CFF" stroke-width="4" opacity="0.65"/>
+</g>
+<g transform="translate(0 327)">
+<path d="M-26 16L26 -4V25L-26 45Z" fill="#3A2A66" stroke="#1A1426" stroke-width="6"/>
+<path d="M-16 21L11 11" fill="none" stroke="#7B5CFF" stroke-width="4" opacity="0.65"/>
+</g>
+<path d="M-27 213h54q8 0 8 8v10q0 8 -8 8h-54q-8 0 -8 -8v-10q0 -8 8 -8Z" fill="#FFC83D" stroke="#1A1426" stroke-width="8"/>
+<path d="M-27 359h54q8 0 8 8v13q0 8 -8 8h-54q-8 0 -8 -8v-13q0 -8 8 -8Z" fill="#FFC83D" stroke="#1A1426" stroke-width="8"/>
+<path d="M-24 368H-3M-24 222H-4" fill="none" stroke="#FFE7A0" stroke-width="5"/>
+<path d="M-29 388H29L15 412H-15Z" fill="#9AA8BC" stroke="#1A1426" stroke-width="8"/>
+<path d="M0 395V402" fill="none" stroke="#6C7A91" stroke-width="6"/>
+<path d="M-236 130Q-189 -16 -37 -30H37Q189 -16 236 130Q143 41 39 38H-39Q-143 41 -236 130Z" fill="#9AA8BC" stroke="#1A1426" stroke-width="10"/>
+<path d="M-215 105Q-133 4 -29 9H29Q152 9 216 106Q140 35 39 33H-39Q-138 35 -215 105Z" fill="#6C7A91"/>
+<path d="M-158 27Q-113 -5 -61 -10M76 -6L93 -2" fill="none" stroke="#fff" stroke-width="7" opacity="0.62"/>
+<path d="M124 45L108 24L120 25L108 12" fill="none" stroke="#1A1426" stroke-width="5"/>
+<path d="M-32 -43h64q12 0 12 12v79q0 12 -12 12h-64q-12 0 -12 -12v-79q0 -12 12 -12Z" fill="#FFC83D" stroke="#1A1426" stroke-width="9"/>
+<path d="M-39 28L0 43L39 26V50H-39Z" fill="#E89B12"/>
+<path d="M0 -26L30 7L0 42L-30 7Z" fill="#2B1E4F" stroke="#1A1426" stroke-width="6"/>
+<path d="M0 -19L22 7L0 33L-10 7Z" fill="#7B5CFF"/>
+<path d="M0 -19L7 5L-10 7Z" fill="#FFF4E0"/>
+</g>
+<g transform="translate(146 48) scale(0.71)">
+<path d="M0 -28 Q3 -4 22 0 Q3 3 0 28 Q-3 3 -22 0 Q-3 -4 0 -28Z" fill="#FFE7A0" stroke="#FFE7A0" stroke-width="3"/>
+</g>
+<g transform="translate(458 273) scale(0.6)">
+<path d="M0 -28 Q3 -4 22 0 Q3 3 0 28 Q-3 3 -22 0 Q-3 -4 0 -28Z" fill="#FFE7A0" stroke="#FFE7A0" stroke-width="3"/>
+</g>
+<g transform="translate(407 235) scale(0.3)">
+<path d="M0 -28 Q3 -4 22 0 Q3 3 0 28 Q-3 3 -22 0 Q-3 -4 0 -28Z" fill="#FFE7A0" stroke="#FFE7A0" stroke-width="3"/>
+</g>
+</g>
+</g>
+</svg>

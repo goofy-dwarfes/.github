@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<title>A foaming tankard with riveted iron hoops</title>
+<g stroke-linecap="round" stroke-linejoin="round">
+<g transform="rotate(-9 255 265)">
+<path d="M329 213H431Q481 213 470 267L448 346Q441 383 393 383H325V338H382Q401 338 404 320L418 257H329Z" fill="#9AA8BC" stroke="#1A1426" stroke-width="10"/>
+<path d="M378 369H408Q428 369 433 343L447 286" fill="none" stroke="#6C7A91" stroke-width="10"/>
+<path d="M392 224H431" fill="none" stroke="#fff" stroke-width="6" opacity="0.62"/>
+<path d="M110 146h217q24 0 24 24v251q0 24 -24 24h-217q-24 0 -24 -24v-251q0 -24 24 -24Z" fill="#C9581A" stroke="#1A1426" stroke-width="10"/>
+<path d="M109 169h194q16 0 16 16v208q0 16 -16 16h-194q-16 0 -16 -16v-208q0 -16 16 -16Z" fill="#F2802E"/>
+<path d="M149 188V408M218 188V408M286 188V408" fill="none" stroke="#1A1426" stroke-width="7"/>
+<path d="M111 272V331M243 276V341M175 334V358M310 232V292" fill="none" stroke="#C9581A" stroke-width="7"/>
+<path d="M192 232Q173 280 195 311Q206 293 192 267" fill="none" stroke="#C9581A" stroke-width="5"/>
+<path d="M85 171h269q10 0 10 10v34q0 10 -10 10h-269q-10 0 -10 -10v-34q0 -10 10 -10Z" fill="#9AA8BC" stroke="#1A1426" stroke-width="9"/>
+<path d="M90 211h254" fill="none" stroke="#6C7A91" stroke-width="10"/>
+<path d="M98 183h58" fill="none" stroke="#fff" stroke-width="5" opacity="0.62"/>
+<circle cx="111" cy="197" r="10" fill="#E89B12" stroke="#1A1426" stroke-width="4"/>
+<circle cx="110" cy="195" r="7.6" fill="#FFC83D"/>
+<circle cx="109" cy="194" r="3" fill="#FFF4E0"/>
+<circle cx="183" cy="197" r="10" fill="#E89B12" stroke="#1A1426" stroke-width="4"/>
+<circle cx="182" cy="195" r="7.6" fill="#FFC83D"/>
+<circle cx="181" cy="194" r="3" fill="#FFF4E0"/>
+<circle cx="255" cy="197" r="10" fill="#E89B12" stroke="#1A1426" stroke-width="4"/>
+<circle cx="254" cy="195" r="7.6" fill="#FFC83D"/>
+<circle cx="253" cy="194" r="3" fill="#FFF4E0"/>
+<circle cx="327" cy="197" r="10" fill="#E89B12" stroke="#1A1426" stroke-width="4"/>
+<circle cx="326" cy="195" r="7.6" fill="#FFC83D"/>
+<circle cx="325" cy="194" r="3" fill="#FFF4E0"/>
+<path d="M85 387h269q10 0 10 10v34q0 10 -10 10h-269q-10 0 -10 -10v-34q0 -10 10 -10Z" fill="#9AA8BC" stroke="#1A1426" stroke-width="9"/>
+<path d="M90 427h254" fill="none" stroke="#6C7A91" stroke-width="10"/>
+<path d="M98 399h58" fill="none" stroke="#fff" stroke-width="5" opacity="0.62"/>
+<circle cx="111" cy="413" r="10" fill="#E89B12" stroke="#1A1426" stroke-width="4"/>
+<circle cx="110" cy="411" r="7.6" fill="#FFC83D"/>
+<circle cx="109" cy="410" r="3" fill="#FFF4E0"/>
+<circle cx="183" cy="413" r="10" fill="#E89B12" stroke="#1A1426" stroke-width="4"/>
+<circle cx="182" cy="411" r="7.6" fill="#FFC83D"/>
+<circle cx="181" cy="410" r="3" fill="#FFF4E0"/>
+<circle cx="255" cy="413" r="10" fill="#E89B12" stroke="#1A1426" stroke-width="4"/>
+<circle cx="254" cy="411" r="7.6" fill="#FFC83D"/>
+<circle cx="253" cy="410" r="3" fill="#FFF4E0"/>
+<circle cx="327" cy="413" r="10" fill="#E89B12" stroke="#1A1426" stroke-width="4"/>
+<circle cx="326" cy="411" r="7.6" fill="#FFC83D"/>
+<circle cx="325" cy="410" r="3" fill="#FFF4E0"/>
+<path d="M86 194C28 198 36 118 89 114C76 73 145 41 181 76C207 27 287 38 297 95C351 72 385 124 360 159C388 197 336 228 312 195Q285 218 251 197V231C251 261 209 262 209 230V191Q185 201 165 186V260C165 315 96 315 96 261V192Z" fill="#FFF4E0" stroke="#1A1426" stroke-width="10"/>
+<path d="M101 211Q112 211 118 197Q139 203 160 185V259Q158 284 136 289Q146 278 143 253V216Q114 222 101 211M214 204Q234 210 246 196V233Q243 246 229 248Q236 243 234 217Z" fill="#FFE7A0"/>
+<path d="M77 149Q85 132 108 136Q111 96 149 98M209 91Q226 69 249 77" fill="none" stroke="#FFC9A3" stroke-width="8"/>
+<circle cx="281" cy="144" r="13" fill="#FFE7A0"/>
+<circle cx="261" cy="161" r="7" fill="#FFE7A0"/>
+</g>
+<circle cx="66" cy="78" r="17" fill="#FFF4E0" stroke="#1A1426" stroke-width="7"/>
+<circle cx="108" cy="41" r="9" fill="#FFF4E0" stroke="#1A1426" stroke-width="6"/>
+<circle cx="364" cy="58" r="14" fill="#FFF4E0" stroke="#1A1426" stroke-width="7"/>
+<g transform="translate(428 117) scale(0.7)">
+<path d="M0 -28 Q3 -4 22 0 Q3 3 0 28 Q-3 3 -22 0 Q-3 -4 0 -28Z" fill="#FFE7A0" stroke="#FFE7A0" stroke-width="3"/>
+</g>
+<g transform="translate(54 338) scale(0.58)">
+<path d="M0 -28 Q3 -4 22 0 Q3 3 0 28 Q-3 3 -22 0 Q-3 -4 0 -28Z" fill="#FFE7A0" stroke="#FFE7A0" stroke-width="3"/>
+</g>
+</g>
+</svg>

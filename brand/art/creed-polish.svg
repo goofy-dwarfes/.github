@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<title>An emerald at the polishing wheel</title>
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M78 433h353q11 0 11 11v21q0 11 -11 11h-353q-11 0 -11 -11v-21q0 -11 11 -11Z" fill="#6C7A91" stroke="#1A1426" stroke-width="10"/>
+<path d="M89 446H172" fill="none" stroke="#fff" stroke-width="6" opacity="0.62"/>
+<path d="M93 333h323q13 0 13 13v43q0 13 -13 13h-323q-13 0 -13 -13v-43q0 -13 13 -13Z" fill="#3A2A66" stroke="#1A1426" stroke-width="10"/>
+<path d="M65 344h379q12 0 12 12v20q0 12 -12 12h-379q-12 0 -12 -12v-20q0 -12 12 -12Z" fill="#FFC83D" stroke="#1A1426" stroke-width="9"/>
+<circle cx="273" cy="315" r="135" fill="#6C7A91" stroke="#1A1426" stroke-width="10"/>
+<circle cx="233" cy="315" r="135" fill="#9AA8BC" stroke="#1A1426" stroke-width="10"/>
+<path d="M290 199L335 199M345 249H388M358 297H403M362 347H398M345 391H380" fill="none" stroke="#1A1426" stroke-width="6" opacity="0.45"/>
+<circle cx="233" cy="315" r="105" fill="#6C7A91" stroke="#1A1426" stroke-width="7"/>
+<circle cx="233" cy="315" r="91" fill="#3A2A66" stroke="#1A1426" stroke-width="6"/>
+<circle cx="233" cy="315" r="70" fill="#2B1E4F"/>
+<path d="M131 259Q160 204 221 201M286 420Q324 400 339 365" fill="none" stroke="#FFF4E0" stroke-width="8" opacity="0.75"/>
+<path d="M162 295Q171 269 192 254M268 381Q295 367 302 340" fill="none" stroke="#7B5CFF" stroke-width="7"/>
+<path d="M168 455L200 319H267L298 455Z" fill="#9AA8BC" stroke="#1A1426" stroke-width="10"/>
+<path d="M219 411L225 377" fill="none" stroke="#6C7A91" stroke-width="8"/>
+<circle cx="233" cy="315" r="46" fill="#FFC83D" stroke="#1A1426" stroke-width="9"/>
+<circle cx="233" cy="315" r="22" fill="#6C7A91" stroke="#1A1426" stroke-width="8"/>
+<circle cx="227" cy="308" r="7" fill="#9AA8BC"/>
+<path d="M140 432h186q10 0 10 10v23q0 10 -10 10h-186q-10 0 -10 -10v-23q0 -10 10 -10Z" fill="#FFC83D" stroke="#1A1426" stroke-width="9"/>
+<path d="M146 442h78.28" fill="none" stroke="#FFE7A0" stroke-width="6"/>
+<path d="M143 466h180" fill="none" stroke="#E89B12" stroke-width="6"/>
+<circle cx="154" cy="453" r="8" fill="#E89B12" stroke="#1A1426" stroke-width="4"/>
+<circle cx="153" cy="451" r="6.08" fill="#FFC83D"/>
+<circle cx="152" cy="450" r="2.4" fill="#FFF4E0"/>
+<circle cx="312" cy="453" r="8" fill="#E89B12" stroke="#1A1426" stroke-width="4"/>
+<circle cx="311" cy="451" r="6.08" fill="#FFC83D"/>
+<circle cx="310" cy="450" r="2.4" fill="#FFF4E0"/>
+<g transform="translate(225 107) rotate(-13) scale(1.08)">
+<path d="M-100 -15L-62 -62H57L100 -15L0 82Z" fill="#3DD6A3"/>
+<path d="M-100 -15L-62 -62H57L100 -15Z" fill="#96F3CE"/>
+<path d="M-100 -15H-44L0 82ZM42 -15H100L0 82Z" fill="#189D86"/>
+<path d="M42 -15H100L0 82Z" fill="#126664" stroke="#126664" stroke-width="0.01" opacity="0.68"/>
+<path d="M0 82L42 -15H0Z M-62 -62L-44 -15L0 -62L42 -15L57 -62Z" fill="#189D86"/>
+<path d="M-100 -15H-44L-62 -62Z M-44 -15H0V-62Z" fill="#DEFFF4"/>
+<path d="M-100 -15L-62 -62H57L100 -15L0 82Z" fill="none" stroke="#1A1426" stroke-width="9"/>
+<path d="M-96 -15H96" fill="none" stroke="#1A1426" stroke-width="4.05" opacity="0.45"/>
+</g>
+<g transform="translate(244 181) scale(1.27)">
+<path d="M0 -28 Q3 -4 22 0 Q3 3 0 28 Q-3 3 -22 0 Q-3 -4 0 -28Z" fill="#FFF4E0" stroke="#FFF4E0" stroke-width="3"/>
+</g>
+<g transform="translate(92 161) scale(0.62)">
+<path d="M0 -28 Q3 -4 22 0 Q3 3 0 28 Q-3 3 -22 0 Q-3 -4 0 -28Z" fill="#FFE7A0" stroke="#FFE7A0" stroke-width="3"/>
+</g>
+<g transform="translate(342 61)">
+<path d="M0 -28 Q3 -4 22 0 Q3 3 0 28 Q-3 3 -22 0 Q-3 -4 0 -28Z" fill="#FFF4E0" stroke="#FFF4E0" stroke-width="3"/>
+</g>
+<g transform="translate(404 96) scale(0.44)">
+<path d="M0 -28 Q3 -4 22 0 Q3 3 0 28 Q-3 3 -22 0 Q-3 -4 0 -28Z" fill="#FFE7A0" stroke="#FFE7A0" stroke-width="3"/>
+</g>
+<path d="M298 157L364 116M340 168L429 152M396 189L455 205" fill="none" stroke="#FFC83D" stroke-width="9"/>
+<circle cx="459" cy="146" r="6" fill="#FFE7A0"/>
+<circle cx="385" cy="103" r="5" fill="#FFE7A0"/>
+</g>
+</svg>
